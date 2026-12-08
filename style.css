@@ -893,6 +893,61 @@ a {
     margin-top: 25px;
 }
 
+ 
+
+/* =========================================
+   FOOTER CONTACT INFORMATION
+========================================= */
+
+.footer-contact {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding-top: 25px;
+    border-top: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.footer-contact h3 {
+    color: #D4AF37;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 35px;
+}
+
+.contact-details p {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.contact-details strong {
+    color: #D4AF37;
+}
+
+.contact-details a {
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+
+.contact-details a:hover {
+    color: #D4AF37;
+    text-decoration: underline;
+}
+
+.footer .designed-by {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.footer .designed-by strong {
+    color: #D4AF37;
+}
 
 /* =========================================
    15. TABLET RESPONSIVE DESIGN
@@ -1207,6 +1262,14 @@ a {
     .navbar a {
         font-size: 11px;
     }
+
+    .footer-contact h3 {
+    font-size: 18px;
+}
+
+.contact-details p {
+    font-size: 12px;
+}
 
 }
 
